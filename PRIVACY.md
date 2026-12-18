@@ -17,6 +17,12 @@ If you enter an OpenAlex API key, a Scopus key or an email address in Settings, 
 ## What it does not do
 No accounts, no analytics, no advertising, no tracking, no selling or sharing of data. Your browsing history is not collected.
 
+## Data types, as declared in the Chrome Web Store
+- Website content: the DOI, title and reference list of the publication you analyse.
+- Personally identifiable information: an email address, only if you choose to enter one in Settings.
+- Authentication information: an OpenAlex or Scopus API key, only if you choose to enter one in Settings.
+All three are optional or limited to what is needed for the analysis. They are sent only to OpenAlex, Crossref, arXiv or Scopus, as described above, and never to the developers.
+
 ## Data from other services
 OpenAlex, Crossref, arXiv and Elsevier handle requests under their own privacy policies.
 
